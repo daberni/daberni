@@ -13,7 +13,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - uses: StevenBtw/gitbonsai@029c5e34ce0c9a429ee5e3a56f2859221b7f4ca7 # v0.5.1
+      - uses: StevenBtw/gitbonsai@b8bde24230dda9253deaaa097fb4de0d3bffe303 # v0.6.4
         id: bonsai
         with:
           output-dir: assets
